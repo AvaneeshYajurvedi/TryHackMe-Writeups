@@ -11,7 +11,7 @@ Answer- **sl{ready}**
 This task is a geolocation challenge and we are provided with the image given below 
 
 
-![[task2_1602089234031.jpg]]
+![Task 2](./task_files/task2_1602089234031.jpg)
 
 The question is pretty much clear 
 
@@ -23,7 +23,7 @@ therefor flag is **sl{carnaby street}**
 # Task 3
 
 This was pretty easy as well....we were given the following image 
-![[task3_1602089306375.jpg]]
+![Task 3](./task_files/task3_1602089306375.jpg)
 
 Using google image search we get to know that it's the Piccadilly Circus tube station and then answering the questions was pretty much easy 
 
@@ -43,7 +43,7 @@ Answer - **sl{4}**
 
 For task 4 this image was provided 
 
-![[task4_1603353588780.jpg]]
+![Task 4](./task_files/task4_1603353588780.jpg)
 
 Notice the words YVR CONNECTS lets research them
 
@@ -63,7 +63,7 @@ Answer - **sl{richmond}**
 
 For task 5 this image was provided 
 
-![[task5_1602347907147.jpg]]
+![Task 5](./task_files/task5_1602347907147.jpg)
 
 Notice The Edinburgh Woolen Mill next to the cafe...if we find where that shop is we find the cafe next to it...It was pretty easy
 It's **The Wee Coffee Shop**
@@ -89,7 +89,7 @@ Answer - **sl{cochrane}**
 
 For task 6 we were given this image 
 
-![[task6_1602348602115.jpg]]
+![Task 6](./task_files/task6_1602348602115.jpg)
 
 Lets use google image search 
 Found it !
@@ -104,7 +104,7 @@ Answer - **sl{andrew knowlton}**
 
 Image provided 
 
-![[task7_1602636111226.png]]
+![Task 7](./task_files/task7_1602636111226.png)
 
 Lets do a google image search....worked again !
 
@@ -116,7 +116,7 @@ Answer - **sl{kjersti stensrud}**
 
 # Task 8
 
-![[task8_1603365958159.png]]
+![Task 8](./task_files/task8_1603365958159.png)
 
 That's lady justice
 
@@ -131,7 +131,7 @@ Answer - **sl{the westin alexandria old town}**
 
 # Task 9
 
-![[task9_1602643917499.mp4]]
+[Watch Task 9 Video](./task_files/task9_1602643917499.mp4)
 
 We were provided with this video..well i kind of took the long path here and researched for quite long by playing the video multiple times and noting down the observations 
 
