@@ -8,6 +8,7 @@ Link - https://www.komoot.com/user/5667624959835
 Visiting this link we get his name to be Jim Lee
 
 Question - What is the retired hacker’s full name?
+
 Answer - Jim Lee
 
 Jim's bio on komoot has a his GitHub link 
@@ -62,6 +63,7 @@ We got his email id
 jimleepro1@gmail.com
 
 Question - What email address did he accidentally expose?
+
 Answer - jimleepro1@gmail.com
 
 Okay for finding his phone number I thought of trying a different approach after spending 20-25 mins trying to find it through passive OSINT 
@@ -75,6 +77,7 @@ contact
 Found the answer to the third question 
 
 Question - What is his phone number?
+
 Answer - +40 743 321 239
 
 Well I kind of hit a dead end after this so i went through all of the findings and remembered that he is going out for hiking and cycling so he would have posted it 
@@ -88,6 +91,7 @@ Just finished my last run before the big day, hopping on the tram for my well-de
 At first i thought he might be somewhere in France but just to crosscheck I ran a google image search and its a place in Romania, after a bit of more research finally I got the location 
 
 Question - In which city is he located?
+
 Answer - Timișoara
 
 Well for the last question if we focus on the post he made on threads saying hopping on the tram for his favorite French supermarket that means we had to hunt for a tram station nearby  the target's post location 
@@ -95,6 +99,7 @@ Well for the last question if we focus on the post he made on threads saying hop
 After a bit of research finally got it
 
 Question - Submit the name of the tram station where he got off on the 7th of May, 2026.
+
 Answer - Piața Gheorghe Domășnean
 
 That's all for now!
